@@ -1,1 +1,4 @@
-Loves `Divide and Conquer`, `Architecture and Layering`, `Encryption`, `Network`
+- Loves `Divide and Conquer`, `Architecture and Layering`, `Encryption`, `Network`
+- Enjoys sketching out a modular architecture or service, then thinking through how the modules interact.
+- Prefers the standard library wherever possible. Fond of Swift and Go because theirs are so well done.
+- Tries hard to keep logic from getting as far as O(n^2)...
